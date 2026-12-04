@@ -20,18 +20,18 @@ There is also a [Quick link reference](#quick-links) at the end.
 ### >Six months out
 - [Scheduling and timetable request](timetable)
 - Check timetable (web publisher)
-- Update teaching availability form.
+- Update teaching availability form.  
 
 ### ~Two months out
 
-- Assessment design and things to note (mark distribution)
+- [Assessment design](assessments)
 - Double-check timetable and ask for changes
 
 
 ### ~One month out
 - Check timetable (*S2 2026 final release is meant to be 10 July*)
-- Course guide in CMS
-- Check out MyTimetable, section buffers.  
+- [Update the course guide in CMS](courseguides)
+- Check [MyTimetable](mytimetable) and buffer sections   
 - Assign tutors to sections
 - Keep an eye on enrolment and update timetable if needed. [Updating timetable](timetable#updating-timetable)
 - Set up Canvas. Canvas guide. Markbook, sections.
@@ -43,7 +43,8 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 - Class reps
 - Recordings
-- Dealing with EAPs
+- Dealing with Education Access Plans (EAPs)
+- Manage Tutors
 - Extensions
 - ECAs
 - Grade disputes

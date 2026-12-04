@@ -2,6 +2,8 @@
 
 ### Required Things
 - Six week rule
+- Multiple things
+- Learning outcomes link on CMS.
 
 ### Limitations
 - No attendance
@@ -10,7 +12,11 @@
 
 ### Other considerations
 
-- 
+- In-class assessment is permitted. Mark this in CMS though!
+- Paper length and tutor stuff
+- Two-week return rule.
+- Alternative assessments, with cross-link to EAPs
+- 🦅 [Mark Distributions](markdistributions)
 
 ### Dealing with AI
 - This is an ongoing process...
