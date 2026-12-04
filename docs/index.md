@@ -7,8 +7,9 @@ This is an evolving document. Some stuff will get fleshed out as I go.
 
 Since deadlines are variable, they are *in italics* as much as possible.
 
-There are a few flags I use to call attention to things
-‼️ for especially urgent information
+There are a few flags I use:   
+‼️ for especially urgent information   
+🦅 For differences if you're coming from a US system
 
 There is also a [Quick link reference](#quick-links) at the end.
 
@@ -22,7 +23,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 ### ~Two months out
 
 - Assessment design and things to note (mark distribution)
-- Double-check timetable and ask for changes 
+- Double-check timetable and ask for changes
 
 
 ### ~One month out
