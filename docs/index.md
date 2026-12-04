@@ -33,7 +33,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - Course guide in CMS
 - Check out MyTimetable, section buffers.  
 - Assign tutors to sections
-- Keep an eye on enrolment and update timetable if needed. [Scheduling and timetable request](timetable#updating-imetable)
+- Keep an eye on enrolment and update timetable if needed. [Scheduling and timetable request](timetable#updating-timetable)
 - Set up Canvas. Canvas guide. Markbook, sections.
 
 
@@ -48,7 +48,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - ECAs
 - Grade disputes
 - Academic integrity
-- Exam scheduling
+- Exam scheduling and exam papers
 
 ---
 
