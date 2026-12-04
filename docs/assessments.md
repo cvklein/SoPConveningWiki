@@ -4,6 +4,7 @@
 - Six week rule
 - Multiple things
 - Learning outcomes link on CMS.
+- EAPs and their consequences
 
 ### Limitations
 - No attendance
@@ -13,6 +14,7 @@
 ### Other considerations
 
 - In-class assessment is permitted. Mark this in CMS though!
+- n/m structure, link to assessment 
 - Paper length and tutor stuff
 - Two-week return rule.
 - Alternative assessments, with cross-link to EAPs

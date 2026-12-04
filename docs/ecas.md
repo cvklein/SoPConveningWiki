@@ -2,4 +2,5 @@
 
 Not handled by you
 Big problem: you don't know if theyre in the pipeline. Ask students.
-Slow pipeline. 
+Slow pipeline.
+Note you can push back. magic phrase. 

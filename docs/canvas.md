@@ -1,6 +1,6 @@
 ## Canvas
 
- Canvas guide. Markbook, sections.
+
 
 ### Structuring your page
 
@@ -8,9 +8,10 @@
 
 ### Markbook
 
-### Sections for larger courses 
+### Sections for larger courses
 
 ### Common pitfalls
 
+access -- note CAT app. Note what happens if you don't 
 published!
 marks and 0s

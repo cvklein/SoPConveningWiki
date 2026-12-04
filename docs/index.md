@@ -17,20 +17,20 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 
 ## Before the Semester
-### >Six months out
+### ~Six months out
 - [Scheduling and timetable request](timetable)
-- [Check timetable on web publisher](timetable#web-publisher)
-- Update teaching availability form.  
+- [Check timetable on web publisher](timetable.md#web-publisher)
+- [Update teaching availability form when asked](timetable#teaching-availability-form)
 
 ### ~Two months out
 
-- [Assessment design](assessments)
+- [Design your assessments](assessments) and think about how you will [structure your course](structuring)
 - [Double-check timetable](timetable#web-publisher) and ask for changes
-- Make sure you have tutors and get in touch with them (Daniel)
+- Make sure you know who your tutors are and get in touch with them. Currently tutor assignments are handled by Daniel Stoljar.
+- Make sure you can see [your canvas page](canvas) and contact admin if not.
 
 
 ### ~One month out
-- Check timetable (*S2 2026 final release is meant to be 10 July*)
 - [Update the course guide in CMS](courseguides)
 - Check [MyTimetable](mytimetable) and [buffer sections](mytimetable#buffering-sections)
 - [Assign tutors to sections](tutors#general-duties)
@@ -45,10 +45,12 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 
 - [Deliver Lectures](lectures)
-- [Manage Education Access Plans (EAPs)](eaps)
+- [Communicate with students](communication)
 - [Work with tutors](tutors)
+- [Enjoy the CAT App](catapp)
+- [Manage Education Access Plans (EAPs)](eaps)
 - [Handle Extension requests](extensions)
-- [Pick Class reps](classreps) 
+- [Pick Class reps](classreps)
 - [Deal With Extenuating Circumstances Applications (ECAs)](ecas)
 - [Deal with Grade Disputes](gradedisputes)
 - [Monitor Academic integrity cases](academicintegrity)
