@@ -7,6 +7,9 @@ This is an evolving document. Some stuff will get fleshed out as I go.
 
 Since deadlines are variable, they are *in italics* as much as possible.
 
+There are a few flags I use to call attention to things
+‼️ for especially urgent information
+
 There is also a [Quick link reference](#quick-links) at the end.
 
 ---
@@ -14,11 +17,11 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Before the Semester
 ### ~Six months out
-- Scheduling and timetable request
+- [Scheduling and timetable request](timetable) 
 
 ### ~Two months out
 
-- Assessment design and things to note
+- Assessment design and things to note (mark distribution)
 
 
 ### ~One month out
@@ -26,7 +29,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - Course guide in CMS
 - Check out MyTimetable, section buffers.  
 - Assign tutors to sections
-- Keep an eye on enrolment
+- Keep an eye on enrolment and update timetable if needed.
 - Set up Canvas
 
 
@@ -48,6 +51,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - Timelines, and how to submit marks  
 - The long tail
 - Amended results form
+- markers meeting
 
 ---
 
