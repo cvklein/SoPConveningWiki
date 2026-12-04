@@ -15,4 +15,4 @@
 
 - Do everything early
 - why teaching availability is so important.
-- 🦅 Differences from US, and 
+- 🦅 Differences from US, and yeah, it's dumb
