@@ -57,10 +57,10 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Exams and post-semester
 - [Examination timing](examinations#exam-timing)
-- [Marks, what they mean, and how to submit them](marking) 
-- markers meeting, grade moderation
-- The long tail
-- Amended results form
+- [Marks, what they mean, and how to submit them](marking)
+- [The markers meeting](marking#markers-meeting)
+- [Amending results](marking#amended-results)
+- [The long tail](marking#the-long-tail)
 
 
 ---
