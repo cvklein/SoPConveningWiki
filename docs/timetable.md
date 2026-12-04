@@ -14,4 +14,5 @@
 ## Helpful Notes
 
 - Do everything early
-🦅 Differences from US, and why teaching availability is so important.
+- why teaching availability is so important.
+- 🦅 Differences from US, and 
