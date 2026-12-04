@@ -19,14 +19,14 @@ There is also a [Quick link reference](#quick-links) at the end.
 ## Before the Semester
 ### >Six months out
 - [Scheduling and timetable request](timetable)
-- Check timetable (web publisher)
+- [Check timetable on web publisher](timetable#web-publisher)
 - Update teaching availability form.  
 
 ### ~Two months out
 
 - [Assessment design](assessments)
-- Double-check timetable and ask for changes
-- Make sure you have tutors (Daniel)
+- [Double-check timetable](timetable#web-publisher) and ask for changes
+- Make sure you have tutors and get in touch with them (Daniel)
 
 
 ### ~One month out
@@ -36,7 +36,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - [Assign tutors to sections](tutors#general-duties)
 - Keep an eye on enrolment and [update timetable](timetable#updating-timetable) if needed.
 - [Set up Canvas](canvas)
-- Permission codes
+- [Get students permission codes](permissioncodes)
 
 
 ---
