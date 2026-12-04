@@ -1,4 +1,9 @@
 
+---
+title: You're the Convenor Now!
+nav_order: 1
+---
+
 ## Introduction
 
 Congratulations! You're convening a course for the School of Philosophy. The systems and bureaucracy at ANU can be overwhelming even to experienced convenors. This is an attempt to make it more manageable.
