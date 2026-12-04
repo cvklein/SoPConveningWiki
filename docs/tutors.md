@@ -8,5 +8,8 @@ What happens in tutorials
 
 ### Union Rules
 
+- General vibe. What they're obliged to do
+- Marking hours. Tell them this is normative.
+
 
 ### Common pain points

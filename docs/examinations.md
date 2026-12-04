@@ -8,7 +8,7 @@
 
 - Note possible shift to midterm timing
 - Final exams
-- Deferred periods 
+- Deferred periods
 
 
 ### Delivering papers
@@ -21,3 +21,7 @@
 - from office, or exams if you're eager.
 - Note that they keep a list of who did what.
 - preservation time.
+
+### Be proactive 
+
+Comminication. Be proactive

@@ -48,7 +48,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - [Manage Education Access Plans (EAPs)](eaps)
 - [Work with tutors](tutors)
 - [Handle Extension requests](extensions)
-- Pick Class reps (explain)
+- [Pick Class reps](classreps) 
 - [Deal With Extenuating Circumstances Applications (ECAs)](ecas)
 - [Deal with Grade Disputes](gradedisputes)
 - [Monitor Academic integrity cases](academicintegrity)
