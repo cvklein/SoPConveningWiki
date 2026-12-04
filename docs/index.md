@@ -17,11 +17,12 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Before the Semester
 ### ~Six months out
-- [Scheduling and timetable request](timetable) 
+- [Scheduling and timetable request](timetable)
 
 ### ~Two months out
 
 - Assessment design and things to note (mark distribution)
+- Double-check timetable and ask for changes 
 
 
 ### ~One month out
@@ -61,3 +62,4 @@ There is also a [Quick link reference](#quick-links) at the end.
 - Mytimetable
 - Canvas
 - policy library
+- dates sharepoint

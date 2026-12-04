@@ -1,8 +1,8 @@
-#The Timetabling Process
+##The Timetabling Process
 
-#Updating Timetable
+##Updating Timetable
 
-#Helpful Notes
+##Helpful Notes
 
 Do everything early
 Differences from US
