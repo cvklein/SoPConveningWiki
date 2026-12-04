@@ -3,7 +3,7 @@
 
 Congratulations! You're convening a course for the School of Philosophy. The systems and bureaucracy at ANU can be overwhelming even to experienced convenors. This is an attempt to make it more manageable.
 
-This is an evolving document. Some stuff will get fleshed out as I go. 
+This is an evolving document. Some stuff will get fleshed out as I go.
 
 Since deadlines are variable, they are *in italics* as much as possible.
 
@@ -14,16 +14,17 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Before the Semester
 ### ~Six months out
-- Scheduling  and timetable request
+- Scheduling and timetable request
 
 ### ~Two months out
-- Check timetable
+
 - Assessment design and things to note
-- Check out MyTimetable, section buffers.  
 
 
 ### ~One month out
+- Check timetable (*S2 2026 final release is meant to be 10 July*)
 - Course guide in CMS
+- Check out MyTimetable, section buffers.  
 - Assign tutors to sections
 - Keep an eye on enrolment
 - Set up Canvas
@@ -38,7 +39,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - ECAs
 - Grade disputes
 - Academic integrity
-- Final exam scheduling
+- Exam scheduling
 
 ---
 
@@ -51,3 +52,8 @@ There is also a [Quick link reference](#quick-links) at the end.
 ---
 
 ## Quick Links
+
+- CMS link
+- Mytimetable
+- Canvas
+- policy library
