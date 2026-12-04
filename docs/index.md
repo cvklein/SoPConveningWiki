@@ -9,7 +9,7 @@ Since deadlines are variable, they are *in italics* as much as possible.
 
 There are a few flags I use:   
 ‼️ for especially urgent information   
-🦅 For differences if you're coming from a US system
+🦅 For differences if you're coming from the US system
 
 There is also a [Quick link reference](#quick-links) at the end.
 
@@ -17,8 +17,10 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 
 ## Before the Semester
-### ~Six months out
+### >Six months out
 - [Scheduling and timetable request](timetable)
+- Check timetable (web publisher)
+- Update teaching availability form.
 
 ### ~Two months out
 
@@ -31,14 +33,16 @@ There is also a [Quick link reference](#quick-links) at the end.
 - Course guide in CMS
 - Check out MyTimetable, section buffers.  
 - Assign tutors to sections
-- Keep an eye on enrolment and update timetable if needed.
-- Set up Canvas
+- Keep an eye on enrolment and update timetable if needed. [Scheduling and timetable request](timetable#updating-imetable)
+- Set up Canvas. Canvas guide. Markbook, sections.
 
 
 ---
 
 ## During the Semester
 
+- Class reps
+- Recordings
 - Dealing with EAPs
 - Extensions
 - ECAs
@@ -50,10 +54,12 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Exams and post-semester
 - Invigilated vs school Exams
+- Exam timing
 - Timelines, and how to submit marks  
+- markers meeting, grade moderation
 - The long tail
 - Amended results form
-- markers meeting
+
 
 ---
 

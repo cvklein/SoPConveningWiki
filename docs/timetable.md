@@ -1,8 +1,13 @@
-##The Timetabling Process
+## The Timetabling Process
 
-##Updating Timetable
+Admin-driven. (when).
+Form-based. Note common hiccups.
+class types.
+Release date
 
-##Helpful Notes
+## Updating Timetable
+
+## Helpful Notes
 
 Do everything early
-Differences from US
+Differences from US, and why teaching availability is so important.
