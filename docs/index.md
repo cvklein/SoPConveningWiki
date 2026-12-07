@@ -20,6 +20,9 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ---
 
+## Whenever you first convene
+
+There are [things to do as a new convenor](newconvenor.md) that you might as well do now. 
 
 ## Before the Semester
 ### ~Six months out
@@ -39,7 +42,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - [Update the course guide in CMS](courseguides)
 - Check [MyTimetable](mytimetable) and [buffer sections](mytimetable#buffering-sections)
 - [Assign tutors to sections](tutors#general-duties)
-- Keep an eye on enrolment.  [Update timetable](timetable#updating-timetable) if needed, and add sections if needed by talking to Daniel. 
+- Keep an eye on enrolment.  [Update timetable](timetable#updating-timetable) if needed, and add sections if needed by talking to Daniel.
 - [Set up Canvas](canvas)
 - [Get students permission codes](permissioncodes)
 
