@@ -22,7 +22,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Whenever you first convene
 
-There are [things to do as a new convenor](newconvenor.md) that you might as well do now. 
+There are [things to do as a new convenor](newconvenor.md) that you might as well do now.
 
 ## Before the Semester
 ### ~Six months out
@@ -71,6 +71,7 @@ There are [things to do as a new convenor](newconvenor.md) that you might as wel
 - [The markers meeting](marking#markers-meeting)
 - [Amending results](marking#amended-results)
 - [The long tail](marking#the-long-tail)
+- Have a look at [your SELTs](selts.md)
 
 
 ---
