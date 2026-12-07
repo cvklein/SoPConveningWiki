@@ -5,4 +5,4 @@ Consider grace period
 Interaction with EAPs
 n/m structuring  
 
-🦅  medical certificates. They 
+🦅  Australians have this thing called a medical certificate issued by a GP. Australians take these very seriously; many students are under the impression that they carry authoritative force just shy of the Bible. They all look really fake.  I assume AI has made them even easier to fake. You can call the GP to verify if you really care. 

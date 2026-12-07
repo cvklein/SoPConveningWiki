@@ -22,7 +22,8 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ## Whenever you first convene
 
-There are [things to do as a new convenor](newconvenor.md) that you might as well do now.
+- There are [things to do as a new convenor](newconvenor.md) that you might as well do now.
+- Who loves acronyms more: ANU or the Army? I don't know, but here's [a handy acronym reference](acronyms.md)
 
 ## Before the Semester
 ### ~Six months out
