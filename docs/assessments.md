@@ -14,7 +14,7 @@
 ### Other considerations
 
 - In-class assessment is permitted. Mark this in CMS though!
-- n/m structure, link to assessment 
+- n/m structure, link to extension  
 - Paper length and tutor stuff
 - Two-week return rule.
 - Alternative assessments, with cross-link to EAPs

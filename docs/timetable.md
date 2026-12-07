@@ -6,6 +6,11 @@
 - class types.
 - Release date
 
+
+### Web publisher
+
+what it is
+
 ### Updating Timetable
 
 - Things that are easy: adding tutorials. shifting tutorial rooms
@@ -17,7 +22,7 @@
 ### Teaching availability form
 
 it's important
-if you didn't b/c you're new they cut you some slack 
+if you didn't b/c you're new they cut you some slack
 
 
 ### Helpful Notes
