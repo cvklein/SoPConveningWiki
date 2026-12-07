@@ -13,7 +13,8 @@ Since deadlines are variable, they are *in italics* as much as possible.
 
 There are a few flags I use:   
 ‼️ for especially urgent information   
-🦅 For differences if you're coming from the US system
+🦅 For differences if you're coming from the US system   
+🤐 For things that we don't necessarily say out loud in all contexts
 
 There is also a [Quick link reference](#quick-links) at the end.
 
@@ -38,7 +39,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 - [Update the course guide in CMS](courseguides)
 - Check [MyTimetable](mytimetable) and [buffer sections](mytimetable#buffering-sections)
 - [Assign tutors to sections](tutors#general-duties)
-- Keep an eye on enrolment and [update timetable](timetable#updating-timetable) if needed.
+- Keep an eye on enrolment.  [Update timetable](timetable#updating-timetable) if needed, and add sections if needed by talking to Daniel. 
 - [Set up Canvas](canvas)
 - [Get students permission codes](permissioncodes)
 
