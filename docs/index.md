@@ -12,7 +12,7 @@ This is an evolving document. Some stuff will get fleshed out as I go.
 Since deadlines are variable, they are *in italics* as much as possible.
 
 There are a few flags I use:   
-‼️ for especially urgent information   
+‼️ for especially important information   
 🦅 For differences if you're coming from the US system   
 🤐 For things that we don't necessarily say out loud in all contexts
 
