@@ -2,11 +2,12 @@
 
 - ADE: The Associate Dean of Education
 - CMS: Course management system
-- CAT app: Courses and teachers
-- EAP: Education Access Plan
-- EBA: Enterprise Bargaining Agreement -- most relevant in setting out tutor duties and pay. 
-- ECA: Extenuating Circumstances application
+- CAT App: [Courses and teachers app](catapp)
+- EAP: [Education Access Plan](eaps.md)
+- EBA: Enterprise Bargaining Agreement -- Union agreement. Most relevant in setting out tutor duties and pay.
+- ECA: [Extenuating Circumstances Application](ecas.md)
 - HoS: Head of school 🦅 = department chair
+- MyTT: [Mytimetable](mytimetable.md)
 - SoP: School of philosophy
-- SELT: Student Evaluation of Teaching and Learning
-- TEQSA: Tertiary Education Quality Something Something. The educational standards regulators that we're afraid of
+- SELT: [Student Evaluation of Learning and Teaching](selts.md)
+- TEQSA: Tertiary Education Quality Standards Association (??). The educational standards regulators.
