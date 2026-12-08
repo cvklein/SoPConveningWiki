@@ -8,6 +8,7 @@
 - ECA: [Extenuating Circumstances Application](ecas.md)
 - HoS: Head of school 🦅 = department chair
 - MyTT: [Mytimetable](mytimetable.md)
+- P&C: Programs and Courses
 - SoP: School of philosophy
 - SELT: [Student Evaluation of Learning and Teaching](selts.md)
 - TEQSA: Tertiary Education Quality Standards Association (??). The educational standards regulators.
