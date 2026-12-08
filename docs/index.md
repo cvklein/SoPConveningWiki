@@ -40,7 +40,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 
 ### ~One month out
-- [Update the course guide in CMS](courseguides)
+- [Create a class summary in CMS](classsummaries.md)
 - Check [MyTimetable](mytimetable) and [buffer sections](mytimetable#buffering-sections)
 - [Assign tutors to sections](tutors#general-duties)
 - Keep an eye on enrolment.  [Update timetable](timetable#updating-timetable) if needed, and add sections if needed by talking to Daniel.
