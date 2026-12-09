@@ -11,6 +11,8 @@
 - Participation 10%
 - Feedback before end of week 6.
 
+### Rubrics
+
 ### Other considerations
 
 - In-class assessment is permitted. Mark this in CMS though!
