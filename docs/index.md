@@ -33,7 +33,7 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 ### ~Two months out
 
-- [Design your assessments](assessments) and think about how you will [structure your course](structuring)
+- [Design your assessments](assessments) and think about how you will [structure your lectures](lectures.md)
 - [Double-check timetable](timetable#web-publisher) and ask for changes
 - Make sure you know who your tutors are and get in touch with them. Currently tutor assignments are handled by Daniel Stoljar.
 - Make sure you can see [your canvas page](canvas) and contact admin if not.
