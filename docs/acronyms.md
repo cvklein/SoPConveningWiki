@@ -1,7 +1,7 @@
 ### Handy Acronym chart
 
 - ADE: The Associate Dean of Education
-- ANUSA: ANU Student Association. The student union†.
+- ANUSA: ANU Student Association. The student union\*.
 - CMS: Course management system
 - CAT App: [Courses and teachers app](catapp)
 - EAP: [Education Access Plan](eaps.md)
@@ -17,4 +17,4 @@
 
 Important note about Acronyms: The ANU style guide strongly warns against forming the possessive of ANU in the ordinary way, and you're encouraged to rephrase. So it's 'The policy of ANU,' never 'ANU's policy'. This is for exactly the reason you think. Yes, ANUSA is on thin ice.
 
-† 🦅  What is a student union? It's like nothing you're familiar with from the US. They run the clubs, advocate on behalf of students, have obscene budgets, spend a lot of time campaigning for election, and are constantly engaged in baffling performative internal politics.  They have angry fights about Palestine. There are honest-to-god Marxist factions. It's like the US right-wing fever dream of what happens at Universities, but also they give out money to the pickup ultimate frisbee teams and complain if you do in-class assessment.  I still don't understand it.
+\* 🦅  What is a student union? It's like nothing you're familiar with from the US. They run the clubs and advocate on behalf of students, but also have obscene budgets, spend a lot of time campaigning for election, and are constantly engaging in performative internal politics that are completely baffling from the outside.  They have angry fights about Palestine. There are competing Marxist splinter factions. It's like a US right-wing fever dream of what happens at Universities, but *also* they give out money to  pickup ultimate frisbee teams and have representatives to the education committee.  I still don't understand it, man. 
