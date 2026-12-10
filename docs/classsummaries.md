@@ -22,4 +22,7 @@ When you're done, Click `State: Draft` at the upper left. In `New state` select 
 
 Confusingly, CMS is also the place where you update course descriptions (and make new courses, and new majors, and who knows what else). That's a slow and compliance-focused process, and you should talk to the Deputy Head before you try. I think this is one reason for the Course Summary process; it takes forever to change a course description, so Course Summaries give you flexibility around the things that matter.
 
-If you find that you're consistently teaching something in a way that's at odds with the description, or you need to update prerequisites, or just generally want to tidy things, let me know and I can walk you through the update. It's not a hard process, it just takes a long time and interacts with various official calendars. 
+If you find that you're consistently teaching something in a way that's at odds with the description, or you need to update prerequisites, or just generally want to tidy things, let me know and I can walk you through the update. It's not a hard process, it just takes a long time and interacts with various official calendars.
+
+
+🦅 Insofar as there's something like a 'Syllabus,' it's this
