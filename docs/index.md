@@ -16,7 +16,7 @@ There are a few flags I use:
 🦅 For differences if you're coming from the US system   
 🤐 For things that we don't necessarily say out loud in all contexts
 
-There is also a [Quick link reference](#quick-links) at the end.
+
 
 ---
 
@@ -76,11 +76,3 @@ There is also a [Quick link reference](#quick-links) at the end.
 
 
 ---
-
-## Quick Links
-
-- CMS link
-- Mytimetable
-- Canvas
-- policy library
-- dates sharepoint

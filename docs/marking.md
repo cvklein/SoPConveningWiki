@@ -13,10 +13,10 @@ ANU uses the following thresholds for grades:
 
 See [the mark distribution page](markdistributions.md) for information about expected numbers of these in each course.
 
-There are also a few grades with special meanings:
+There are also a few grades with special meanings. The full list [is here](https://www.anu.edu.au/students/program-administration/assessments-exams/grading-scale) but the useful ones are:
 - Deferred Assessment (DA): usually entered if someone has an [ECA](ecas.md) for a deferred exam.
 - Results Pending (RP): if there's a procedural holdup (ongoing mark dispute, academic integrity)
-- PX: For marks between 45 and 50, you enter a PX, and then give them a supplemental exam in the supplemental/deferred exam period of the next semester. If they pass the exam, the mark changes to a PS (passed via supplemental); if not, it changes to an N. This is an irritating process, but luckily PX grades are statistically under-represented compared to what you'd expect...  
+- PX: For marks between 45 and 50, you enter a PX, and then give them a supplemental exam in the supplemental/deferred exam period of the next semester. If they pass the exam, the mark changes to a 50 and the grade a PS (passed via supplemental); if not, it changes to the original mark and an N. This is an irritating process, but luckily PX grades are statistically under-represented compared to what you'd expect.  
 
 
 ### Submitting marks
@@ -42,9 +42,9 @@ You might need to change a mark, or update a DA, etc.
 
 I don't even know what the procedure is supposed to be anymore. There used to be a form, which I can give you but can't find to link. If there's still a form, I have a python script to fill out a bunch at once (for larger courses).
 
-I'd suggest contacting CASS admin to start.
+I'd suggest contacting CASS admin to start. Maybe they're just doing it now.
 
 
 ### The long tail
 
-In bigger courses there will inevitably be a long tail of deferred exams. If you're an HDR convenor, please take the time to do a good handoff to the undergrad coordinator, including your markbook and records of how much is outstanding! 
+In bigger courses there will inevitably be a long tail of deferred exams. If you're an HDR student convening a course, please take the time to do a good handoff to the undergrad coordinator, including your markbook and records of how much is outstanding.
