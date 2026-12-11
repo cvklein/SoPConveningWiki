@@ -1,4 +1,4 @@
-## Education Access Plans
+## Education Access Plans (EAPs)
 
 Educational access plans (EAPs) provide accomodations for students with various forms of recognised disability. They list accomodations required for courses. You will get a lot of these, as ANU takes a fairly accomodating and expansive attitude towards them. In a large class you should expect a much as 30% of students to have one.
 
