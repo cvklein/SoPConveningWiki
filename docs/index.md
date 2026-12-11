@@ -52,7 +52,6 @@ There are a few flags I use:
 
 ## During the Semester
 
-
 - [Deliver Lectures](lectures)
 - [Communicate with students](communication)
 - [Pick Class reps](classreps)
@@ -63,7 +62,7 @@ There are a few flags I use:
 - [Deal With Extenuating Circumstances Applications (ECAs)](ecas)
 - [Deal with Grade Disputes](gradedisputes)
 - [Monitor Academic integrity cases](academicintegrity)
-- [Schedule exams and deliver papers](examinations)
+- [Schedule exams and deliver papers](examinations.md)
 
 ---
 
