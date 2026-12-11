@@ -37,14 +37,14 @@ There are a few flags I use:
 - [Double-check timetable](timetable#web-publisher) and ask for changes
 - Make sure you know who your tutors are and get in touch with them. Currently tutor assignments are handled by Daniel Stoljar.
 - Make sure you can see [your canvas page](canvas) and contact admin if not.
+- [Create a class summary in CMS](classsummaries.md)
 
 
 ### ~One month out
-- [Create a class summary in CMS](classsummaries.md)
-- Check [MyTimetable](mytimetable) and [buffer sections](mytimetable#buffering-sections)
-- [Assign tutors to sections](tutors#general-duties)
-- Keep an eye on enrolment.  [Update timetable](timetable#updating-timetable) if needed, and add sections if needed by talking to Daniel.
-- [Set up Canvas](canvas)
+
+- Monitor enrolment on [MyTimetable](mytimetable) and [buffer sections](mytimetable#buffering-sections)
+- [Assign tutors to sections](tutors#general-duties), and talk to us about adding sections if needed.
+- [Finish setting up Canvas](canvas)
 - [Get students permission codes](permissioncodes)
 
 
