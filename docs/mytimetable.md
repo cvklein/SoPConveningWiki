@@ -3,8 +3,8 @@
 ### What it is and when to use it.
 
 MyTimetable is the system that manages enrolment to tutorail sessions. The 2027 version should be available here:   
-[https://mytimetable.anu.edu.au/odd/admin/adminLoginExe.do](https://mytimetable.anu.edu.au/even/admin/adminLoginExe.do)   
-But not until **WHEN? It's the 2026 version now**.  Note the URL scheme: for an even-numbed year, change 'odd' to 'even'.
+[https://mytimetable.anu.edu.au/odd/admin/adminLoginExe.do](https://mytimetable.anu.edu.au/odd/admin/adminLoginExe.do)   
+It officially opens 18 January 2027, but appears to be available now. 
 
 When you log in, you'll see a bunch of helpful linked pages. To find your course, enter it into the search box at the upper left. Clicking it will give you an overview, including each section and the ability to generate excel lists. You'll also get an
 
@@ -24,4 +24,4 @@ The most useful tool is buffering. If you look at the tutorial screen, you'll se
 - You can dynamically change these through the first few weeks. You have access to MyTimetable before students do, by a few weeks.  I often set adjusted size even lower--say, 20--and then open things up after sections start filling.
 - If a section is at 25 but you need to shove one more person in, you can manually allocate and there will be room.
 - If you set buffer = -adjusted size, you close off a section. This is useful early on if you think you won't have enough students to fill all the tutorials. Close off the least attractive ones, and then you don't get stuck with 4 people in a tutorial. It's possible to close a section after students start allocating, but much harder. Whereas you can always reopen it if enrolments pick up, just by reversing the buffer.
-- You can make sections bigger too. But you can't make a section bigger than the Room Capacity -- that's a hard limit. You can't overload it with a manual allocation either. 
+- You can make sections bigger too. But you can't make a section bigger than the Room Capacity -- that's a hard limit. You can't overload it with a manual allocation either.
