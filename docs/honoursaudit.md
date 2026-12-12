@@ -1,4 +1,4 @@
-##Honours Students Auditing Courses
+## Honours Students Auditing Courses
 
 So, an honours student wants to audit your course...
 

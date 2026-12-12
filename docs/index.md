@@ -55,7 +55,7 @@ There are a few flags I use:
 - [Deliver Lectures](lectures)
 - [Communicate with students](communication)
 - [Pick Class reps](classreps)
-= [Deal with Honours Student Auditors](honoursaudit.md)
+- [Deal with Honours Student Auditors](honoursaudit.md)
 - [Work with tutors](tutors)
 - [Play with the the CAT App](catapp)
 - [Manage Education Access Plans (EAPs)](eaps)
