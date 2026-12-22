@@ -12,6 +12,12 @@ There is tutor training both at the School and College level that should help th
 
 You're ultimately the backstop for complaints, and I'd encourage policies that minimise the amount of time that tutors have to deal with (e.g.) EAPs, excuses, or mark complaints. One useful policy that I've used as part of a general [grade dispute policy](gradedisputes.md) is that tutors cannot change marks after they are assigned---complaints must go through you. This saves them a lot of hassle.
 
+### Timesheets
+
+You'll get tutor timesheets to approve. This involves following a link from the reminder email and clicking approve. Near the end of the semester there will be warnings about 10% of budget remaining; that's expected. Try to do these quickly, as they need to get in before various cutoffs for tutors to be paid on time.
+
+If you haven't seen a timesheet from a tutor for a while, raise it with them to make sure there are no problems. In the past, I think there was a considerable amount of meta-gaming of timesheets for tax reasons, or just to even out money (particularly for marking), or something. I think this never worked well, and it is now strongly discouraged by finance and HR, so they should be putting in timesheets regularly for the hours they worked. 
+
 ### Rules and tips
 
 Tutors are obliged to be across the material, to run one hour a week of office hours, to show up to their sections,  to mark work for the students in their section, and (more nebulously) be around to calibrate and plan. These are actually set out in the Enterprise Bargaining Agreement, and part of their contract.
