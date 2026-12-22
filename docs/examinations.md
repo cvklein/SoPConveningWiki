@@ -23,7 +23,7 @@ Typically you'll get script books for the answers. Centrally invigilated exams w
 
 Most final exams are scheduled in the two weeks after the semester. This keeps shifting though.
 
-Midterms exams used to be scheduled ad-hoc for your class time, but there's strong rumour that they're going to be scheduled during the teaching break.
+Midterms exams used to be scheduled ad-hoc for your class time. There was a proposal to start scheduling them during the teaching break, but this was very unpopular with students and is officially on hold. 
 
 There is a new deferred exam period that happens after the main exam block, to handle students with [ECAs](ecas.md) which have resolved quickly. Then there is a second deferred period, usually now in the first week of the following semester, to cover deferred and supplemental exams. My advice is to be proactive about this, and to continue to bug exams to make sure your deferred exam is scheduled. They are supposed to do this automatically, but it's dicey. Also, for unclear reasons, exams currently wants to interact with CASS admin, not convenors.
 
